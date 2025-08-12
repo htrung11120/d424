@@ -1,0 +1,18 @@
+<nav class="left-panel">
+  <ul>
+    <li><a routerLink="/user-profile/overview">User Profile</a></li>
+    <li><a routerLink="/user-profile/orders">Order Tracking</a></li>
+    <li *ngIf="userRole?.toLowerCase() === 'seller'">
+      <a routerLink="/user-profile/products">Products List</a>
+    </li>
+    <li *ngIf="userRole?.toLowerCase() === 'seller'">
+      <a routerLink="/user-profile/create-order">Add Product</a>
+    </li>
+    <li><a routerLink="/user-profile/help">Help & Support</a></li>
+    <li>
+      <button class="left-panel-logout" (click)="logout()">
+        <span style="font-weight: 600; color: #c0392b"> Log Out</span>
+      </button>
+    </li>
+  </ul>
+</nav>

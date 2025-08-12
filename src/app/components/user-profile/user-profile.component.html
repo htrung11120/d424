@@ -1,0 +1,28 @@
+<app-nav-bar></app-nav-bar>
+<div class="d-flex flex-row user-profile-container">
+  <app-left-pannel></app-left-pannel>
+  <router-outlet></router-outlet>
+</div>
+
+<!-- <div class="profile-card" *ngIf="user">
+  <div class="profile-avatar">
+    <img
+      src="https://ui-avatars.com/api/?name={{
+        user.fullName || user.username
+      }}&background=0D8ABC&color=fff"
+      alt="User Avatar"
+    />
+  </div>
+  <div class="profile-details">
+    <h2>{{ user.fullName || user.username }}</h2>
+    <p><strong>Username:</strong> {{ user.username }}</p>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+    <p><strong>Role:</strong> {{ user.role }}</p>
+    <p>
+      <strong>Account Created:</strong> {{ user.createdAt | date : "medium" }}
+    </p>
+  </div>
+</div>
+<div *ngIf="!user">
+  <p>No user information available.</p>
+</div> -->

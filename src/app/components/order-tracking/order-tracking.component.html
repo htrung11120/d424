@@ -1,0 +1,31 @@
+<div class="py-4 container">
+  <h2 class="mb-4">Order Tracking</h2>
+  <div *ngIf="orders && orders.length; else noOrders">
+    <div *ngFor="let order of orders" class="mb-4 card">
+      <div class="card-header">
+        <strong>Order #{{ order.id }}</strong> - {{ order.status }}<br />
+        <small class="text-muted"
+          >Date: {{ order.orderDate | date : "medium" }}</small
+        >
+      </div>
+      <div class="card-body">
+        <h5 class="card-title">Total: ${{ order.totalAmount }}</h5>
+        <div *ngIf="order.orderItems && order.orderItems.length">
+          <h6>Items:</h6>
+          <ul class="list-group list-group-flush">
+            <li *ngFor="let item of order.orderItems" class="list-group-item">
+              <div class="fw-semibold">{{ item.productName }}</div>
+              <div>{{ item.productDescription }}</div>
+              <div>Category: {{ item.productCategory }}</div>
+              <div>Quantity: {{ item.quantity }}</div>
+              <div>Price: ${{ item.price }}</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <ng-template #noOrders>
+    <div class="alert alert-info">No orders found.</div>
+  </ng-template>
+</div>

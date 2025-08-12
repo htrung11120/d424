@@ -1,0 +1,85 @@
+body,
+.user-profile-page {
+  background: #f4f8fb;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.user-profile-page {
+  width: 100vw;
+  max-width: 100vw;
+  margin: 0;
+  padding: 3rem 0 2rem 0;
+  box-sizing: border-box;
+}
+
+.user-profile-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2.5rem;
+  padding-left: 5vw;
+  padding-right: 5vw;
+  width: 100vw;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+.user-avatar {
+  border-radius: 50%;
+  gap: 30px;
+  height: 110px;
+  object-fit: cover;
+  border: 4px solid #0d8abc;
+  background: #eaf6fb;
+  box-shadow: 0 2px 8px rgba(13, 138, 188, 0.08);
+}
+
+.user-profile-header h1 {
+  color: #0d8abc;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.user-profile-details {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08), 0 1.5px 4px rgba(0, 0, 0, 0.04);
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: box-shadow 0.2s;
+}
+.user-profile-details:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12), 0 3px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 2rem;
+  width: 100vw;
+  max-width: 100vw;
+  box-sizing: border-box;
+  color: #0d8abc;
+  margin-right: 1.2rem;
+}
+
+.role-badge {
+  background: #0d8abc;
+  color: #fff;
+  padding: 0.25rem 0.9rem;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.loading {
+  color: #888;
+  font-style: italic;
+  margin-top: 2rem;
+  display: block;
+  text-align: center;
+}
+  /* Bootstrap will be used for all styling. Custom CSS removed. */

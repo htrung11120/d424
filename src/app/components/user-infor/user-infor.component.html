@@ -1,0 +1,59 @@
+<div class="py-5 container">
+  <div class="justify-content-start row">
+    <div class="col-12">
+      <div class="shadow-sm card">
+        <div class="card-body">
+          <div class="d-flex align-items-center mb-4">
+            <img
+              class="me-3 border border-3 border-primary rounded-circle"
+              style="
+                width: 96px;
+                height: 96px;
+                object-fit: cover;
+                background: #eaf6fb;
+              "
+              src="https://ui-avatars.com/api/?name={{
+                user?.name || 'User'
+              }}&background=0D8ABC&color=fff&size=128"
+              alt="User Avatar"
+            />
+            <h2 class="mb-0 text-primary fw-bold">User Profile</h2>
+          </div>
+          <div *ngIf="user; else loading">
+            <div class="mb-3 row">
+              <label class="text-primary col-sm-4 col-form-label fw-semibold"
+                >Name:</label
+              >
+              <div class="pt-2 col-sm-8">{{ user.fullName }}</div>
+            </div>
+            <div class="mb-3 row">
+              <label class="text-primary col-sm-4 col-form-label fw-semibold"
+                >Email:</label
+              >
+              <div class="pt-2 col-sm-8">{{ user.email }}</div>
+            </div>
+            <div class="mb-3 row">
+              <label class="text-primary col-sm-4 col-form-label fw-semibold"
+                >Username:</label
+              >
+              <div class="pt-2 col-sm-8">{{ user.username }}</div>
+            </div>
+            <div class="mb-3 row">
+              <label class="text-primary col-sm-4 col-form-label fw-semibold"
+                >Role:</label
+              >
+              <div class="pt-2 col-sm-8">
+                <span class="bg-primary px-3 py-2 badge">{{ user.role }}</span>
+              </div>
+            </div>
+          </div>
+          <ng-template #loading>
+            <div class="py-4 text-secondary text-center">
+              Loading user information...
+            </div>
+          </ng-template>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

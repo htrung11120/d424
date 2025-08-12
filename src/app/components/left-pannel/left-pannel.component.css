@@ -1,0 +1,61 @@
+/* Style for logout button in left panel */
+.left-panel-logout {
+  width: 100%;
+  background: #ffeaea;
+  color: #c0392b;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.left-panel-logout:hover {
+  background: #ffd6d6;
+  color: #a93226;
+}
+.left-panel {
+  width: 320px;
+  min-height: 100vh;
+  background: #fff;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.04);
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.left-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.left-panel li {
+  margin-bottom: 1.5rem;
+}
+
+.left-panel a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: black;
+  font-size: 1.08rem;
+  font-weight: 500;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+.left-panel a:hover,
+.left-panel a.active {
+  background: #e0eafc;
+  color: #111;
+}
+
+.icon {
+  font-size: 1.2rem;
+}
